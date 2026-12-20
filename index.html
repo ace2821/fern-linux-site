@@ -24,6 +24,7 @@
       <nav class="main-nav" aria-label="Nawigacja główna">
         <ul>
           <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="trinit.html">Trinit</a></li>
           <li><a href="downloads.html">Downloads</a></li>
           <li><a href="docs.html">Docs</a></li>
           <li><a href="github.html">GitHub</a></li>
@@ -68,10 +69,18 @@
 
       <section aria-labelledby="ekran">
         <h2 id="ekran">Fern Linux na ekranie</h2>
-        <p class="section-intro">Prawdziwy wygląd systemu: wynik polecenia
-        <code>fastfetch</code> z danymi komputera oraz lista usług z
-        <code>trictl status</code>.</p>
+        <p class="section-intro">Prawdziwy wygląd systemu: otwarte menu aplikacji,
+        centrum ustawień, wynik polecenia <code>fastfetch</code> z danymi komputera
+        oraz lista usług z <code>trictl status</code>.</p>
         <div class="screens">
+          <figure>
+            <img src="assets/screen-menu.png" loading="lazy" width="1280" height="800"
+                 alt="Otwarte menu aplikacji Fern Linux w stylu Whisker Menu: pole wyszukiwania, kategorie, lista programów i przyciski sesji">
+          </figure>
+          <figure>
+            <img src="assets/screen-settings.png" loading="lazy" width="1280" height="800"
+                 alt="Okno Ustawienia BlinkWC ze stroną Wygląd: wybór motywu, koloru akcentu, czcionki oraz motywów GTK, ikon i kursora">
+          </figure>
           <figure>
             <img src="assets/screen-fastfetch.png" loading="lazy" width="1280" height="752"
                  alt="Zrzut ekranu z wynikiem polecenia fastfetch: logo paproci w ASCII oraz dane systemu, w tym nazwa systemu, jądro i pamięć">
@@ -80,10 +89,6 @@
             <img src="assets/screen-trictl.png" loading="lazy" width="1280" height="752"
                  alt="Zrzut ekranu z wynikiem polecenia trictl status: lista usług Trinita wraz ze stanem, numerem PID i czasem działania">
           </figure>
-          <!-- Miejsca na kolejne zrzuty z QEMU. Wklej w tej siatce:
-               <figure><img src="assets/screen-XXX.png" width="1280" height="752" alt="..."></figure>
-               albo puste miejsce w gotowym stylu:
-               <figure class="screen-slot" aria-hidden="true"></figure> -->
         </div>
       </section>
 
@@ -199,6 +204,7 @@
       <p class="footer-copy">Fern Linux — projekt hobbystyczny.</p>
       <nav class="foot-nav" aria-label="Stopka">
         <a href="index.html">Home</a>
+        <a href="trinit.html">Trinit</a>
         <a href="downloads.html">Downloads</a>
         <a href="docs.html">Docs</a>
         <a href="github.html">GitHub</a>
