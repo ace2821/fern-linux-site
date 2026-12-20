@@ -670,3 +670,66 @@ tbody tr:last-child td { border-bottom: none; }
   table { font-size: 0.92rem; }
   th, td { padding: 9px 10px; }
 }
+
+/* ---------- Strona Trinita: motyw czerwono-bordowo-pomarańczowy ---------- */
+
+/* Wspólne tokeny witryny przemapowane na paletę Trinita. Reguła działa
+   tylko na stronie z <body class="trinit">, więc reszta serwisu zostaje
+   zielona. */
+.trinit {
+  --trinit-bg: #1b0d10;        /* tło strony (bordowe) */
+  --trinit-bg-soft: #241116;   /* tła pomocnicze */
+  --trinit-card: #26131a;      /* karty, tabele */
+  --trinit-line: #4d2429;      /* obramowania */
+  --trinit-text: #f8ece7;      /* tekst główny (jasny) */
+  --trinit-text-soft: #e4cfc7; /* tekst pomocniczy */
+  --trinit-muted: #c9aba3;     /* tekst przygaszony */
+  --trinit-red: #b3261e;       /* ciemna czerwień */
+  --trinit-orange: #e05a2b;    /* pomarańczowy akcent */
+  --trinit-amber: #f2a65a;     /* jasny akcent: linki, nagłówki */
+
+  --fern: var(--trinit-orange);
+  --fern-dark: var(--trinit-amber);
+  --fern-deep: #14070a;
+  --fern-soft: #3a161a;
+  --fern-soft2: #5a2327;
+  --ink: var(--trinit-text);
+  --ink-soft: var(--trinit-text-soft);
+  --muted: var(--trinit-muted);
+  --bg: var(--trinit-bg);
+  --bg-soft: var(--trinit-bg-soft);
+  --bg-band: #2b1419;
+  --card: var(--trinit-card);
+  --line: var(--trinit-line);
+  --code-bg: #2a1216;
+  --code-fg: var(--trinit-text);
+  --shadow: 0 10px 30px -14px rgba(0, 0, 0, 0.65);
+}
+
+/* Elementy, które w bazowym stylu mają kolory wpisane na sztywno. */
+.trinit main { background: var(--trinit-bg); }
+
+.trinit .page-head h1 { color: var(--trinit-amber); }
+
+.trinit .site-header { border-bottom-color: var(--trinit-red); }
+
+.trinit .site-footer { color: var(--trinit-muted); }
+.trinit .footer-copy { color: var(--trinit-text); }
+.trinit .site-footer a { color: var(--trinit-amber); }
+.trinit .site-footer a:hover { color: #ffffff; }
+.trinit .site-footer a:focus-visible { outline-color: var(--trinit-amber); }
+
+.trinit .skip-link:focus { background: var(--trinit-red); color: #ffffff; }
+
+.trinit .btn-primary { background: var(--trinit-red); color: #ffffff; }
+.trinit .btn-primary:hover { background: #8f1d17; color: #ffffff; }
+.trinit .btn-outline {
+  border-color: var(--trinit-orange);
+  color: var(--trinit-amber);
+  background: transparent;
+}
+.trinit .btn-outline:hover { background: var(--fern-soft); color: var(--trinit-amber); }
+
+/* Warianty etykiet kart (tag) w barwach Trinita. */
+.trinit .tag--toml { background: var(--fern-soft); color: var(--trinit-amber); }
+.trinit .tag--labwc { background: #2b1419; color: var(--trinit-orange); }
